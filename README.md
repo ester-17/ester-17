@@ -2,8 +2,9 @@
 
 **`Desenvolvedora FullStack`**
 
-Me chamo Ester Santos Oliveira, tenho 20 anos. Concluí o ensino médio integrado ao curso técnico em Mecatrônica pela Etec Rubens de Faria e Souza. Posteriormente, cursei Desenvolvimento de Sistemas pela Etec Fernando Prestes. Atualmente, estou cursando Engenharia da Computação pela Anhanguera.
+Estudante de Engenharia da Computação na Anhanguera, com formação técnica em Mecatrônica e Desenvolvimento de Sistemas pelas Etecs Rubens de Faria e Souza e Fernando Prestes.
 
+Tenho interesse em desenvolvimento de software, especialmente com Python, APIs, bancos de dados e integração de sistemas. Desenvolvo projetos próprios buscando aprofundar meus conhecimentos em arquitetura de software, boas práticas, documentação e construção de aplicações.
 ---
 
 ### ⚙️ Linguagens e Tecnologias
