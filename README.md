@@ -5,6 +5,7 @@
 Estudante de Engenharia da Computação na Anhanguera, com formação técnica em Mecatrônica e Desenvolvimento de Sistemas pelas Etecs Rubens de Faria e Souza e Fernando Prestes.
 
 Tenho interesse em desenvolvimento de software, especialmente com Python, APIs, bancos de dados e integração de sistemas. Desenvolvo projetos próprios buscando aprofundar meus conhecimentos em arquitetura de software, boas práticas, documentação e construção de aplicações.
+
 ---
 
 ### ⚙️ Linguagens e Tecnologias
